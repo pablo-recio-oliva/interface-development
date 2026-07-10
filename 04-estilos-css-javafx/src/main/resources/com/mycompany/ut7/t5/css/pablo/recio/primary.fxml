@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" stylesheets="@primera.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.ut7.t5.css.pablo.recio.PrimaryController">
+   <children>
+      <Button layoutX="82.0" layoutY="211.0" mnemonicParsing="false" onAction="#AbrirSegundaVentana" styleClass="btn-outline" text="Ir a la ventana 2">
+         <font>
+            <Font size="23.0" />
+         </font>
+      </Button>
+      <Label layoutX="220.0" layoutY="115.0" text="Esta es la primera ventana">
+         <font>
+            <Font size="27.0" />
+         </font>
+      </Label>
+      <Button layoutX="55.0" layoutY="311.0" mnemonicParsing="false" onAction="#mostrarError" styleClass="btn-primary" text="Error" />
+      <Button layoutX="140.0" layoutY="311.0" mnemonicParsing="false" onAction="#mostrarInfo" styleClass="btn-round" text="Info" />
+      <Button layoutX="223.0" layoutY="311.0" mnemonicParsing="false" onAction="#mostrarWarning" styleClass="btn-primary" text="Warning" />
+      <Button layoutX="328.0" layoutY="311.0" mnemonicParsing="false" onAction="#mostrarConfirmation" styleClass="btn-round" text="Confirmation" />
+      <Button layoutX="459.0" layoutY="311.0" mnemonicParsing="false" onAction="#pedirDato" styleClass="btn-primary" text="Pedir Dato" />
+      <Button layoutX="318.0" layoutY="211.0" mnemonicParsing="false" onAction="#AbrirTerceraVentana" styleClass="btn-outline" text="Ir a la ventana 3">
+         <font>
+            <Font size="23.0" />
+         </font>
+      </Button>
+   </children>
+</Pane>

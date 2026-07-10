@@ -1,0 +1,112 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 20 may 2026, 19:25:58
+    Author     : alumno
+*/
+
+/* 1. Estilo para el Panel Principal (Root) */
+.root {
+    -fx-background-color: #F0F8FF; /* AliceBlue: Un azul celeste muy tenue y elegante */
+    -fx-font-family: "Segoe UI", "Quicksand", sans-serif;
+}
+
+/* Contenedores hijos para que resalten sobre el fondo */
+VBox, HBox, GridPane, AnchorPane, BorderPane {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 15;
+    -fx-effect: dropshadow(gaussian, rgba(162, 210, 255, 0.6), 10, 0, 0, 5); /* Sombra celeste suave */
+    -fx-padding: 20;
+}
+
+/* 2. Estilos para Texto (Labels) */
+
+/* Estilo 1: Título Principal (Rosa Pastel Oscuro) */
+.titulo-principal {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #db7093; /* PaleVioletRed */
+}
+
+/* Estilo 2: Subtítulo (Celeste) */
+.subtitulo {
+    -fx-font-size: 18px;
+    -fx-text-fill: #5dade2; /* Soft Blue */
+    -fx-font-style: italic;
+}
+
+/* Estilo 3: Texto Normal */
+.label {
+    -fx-text-fill: #4a4a4a;
+    -fx-font-size: 14px;
+}
+
+/* Estilo 4: Texto Destacado en Rosa Fuerte */
+.texto-destacado {
+    -fx-text-fill: #ff69b4; /* HotPink */
+    -fx-font-weight: bold;
+}
+
+/* Estilo 5: Texto de Información en Celeste Oscuro */
+.texto-info {
+    -fx-text-fill: #2980b9;
+    -fx-font-size: 12px;
+}
+
+/* 3. Estilos para Botones */
+
+/* Botón Base (Rosa Pastel) */
+.button {
+    -fx-background-color: #ff9eb5; /* Rosa pastel legible */
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #ff7f9d;
+}
+
+/* Botón Estilo 2: Celeste */
+.btn-celeste {
+    -fx-background-color: #a2d2ff; /* Celeste pastel */
+}
+
+.btn-celeste:hover {
+    -fx-background-color: #8bc4ff;
+}
+
+/* Botón Estilo 3: Redondo (Píldora) */
+.btn-redondo {
+    -fx-background-radius: 20;
+}
+
+/* Botón Estilo 4: Outline (Blanco con borde rosa) */
+.btn-outline {
+    -fx-background-color: transparent;
+    -fx-border-color: #ff9eb5;
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+    -fx-text-fill: #ff9eb5;
+}
+
+.btn-outline:hover {
+    -fx-background-color: #fff0f5;
+}
+
+/* Botón Estilo 5: Con Sombra Suave */
+.btn-sombra {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 6, 0, 0, 3);
+}
+
+/* Extra: Campos de texto a juego */
+.text-field, .password-field, .text-area {
+    -fx-background-color: #fdfbf7;
+    -fx-border-color: #dceefc;
+    -fx-border-width: 1;
+    -fx-border-radius: 5;
+    -fx-padding: 8;
+}

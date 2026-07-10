@@ -1,0 +1,70 @@
+/*
+ * Empty Stylesheet file.
+ */
+
+.mainFxmlClass {
+
+}
+
+/* 1. Estilo Panel Principal */
+.root {
+    -fx-background-color: #F0F7F4; /* Fondo menta muy suave */
+    -fx-font-family: "Open Sans", sans-serif;
+}
+
+/* 2. Estilos para Texto (Labels) */
+.label {
+    -fx-text-fill: #3E2723; /* Marrón oscuro */
+}
+
+/* Estilo 2: Título */
+.titulo-ventana {
+    -fx-font-size: 30px;
+    -fx-text-fill: #00695C; /* Verde agua oscuro */
+}
+
+/* Estilo 3: Texto Negrita */
+.texto-fuerte {
+    -fx-font-weight: bold;
+    -fx-text-fill: #4E342E;
+}
+
+/* Estilo 4: Texto Suave */
+.texto-suave {
+    -fx-text-fill: #8D6E63; /* Marrón claro */
+}
+
+/* Estilo 5: Texto con fondo */
+.texto-fondo {
+    -fx-background-color: #D7CCC8;
+    -fx-padding: 5px;
+    -fx-background-radius: 5px;
+}
+
+/* 3. Estilos para Botones */
+/* Botón Base (Verde Agua) */
+.button {
+    -fx-background-color: #009688;
+    -fx-text-fill: white;
+}
+
+/* Botón Estilo 2: Marrón */
+.btn-marron {
+    -fx-background-color: #4E342E;
+}
+
+/* Botón Estilo 3: Hover (más oscuro) */
+.button:hover {
+    -fx-background-color: #00796B;
+}
+
+/* Botón Estilo 4: Con sombra */
+.btn-sombra {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 0, 2);
+}
+
+/* Botón Estilo 5: Grande */
+.btn-large {
+    -fx-padding: 15 30 15 30;
+    -fx-font-size: 16px;
+}

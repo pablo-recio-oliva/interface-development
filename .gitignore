@@ -1,0 +1,38 @@
+# Maven
+target/
+
+# NetBeans
+nbproject/private/
+build/
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.bak
+
+# Bases de datos locales
+*.db
+*.sqlite
+
+# PDFs generados
+*.pdf
+
+# Archivos exportados
+*.csv
+*.xlsx
+
+# Ficheros compilados
+*.class

@@ -1,0 +1,6 @@
+=== PEDIDO ===
+Hamburguesa Clásica | Bacon  | 6.5 €
+Hamburguesa Clásica | Queso Bacon Huevo  | 9.5 €
+Hamburguesa de Pollo | Queso Bacon Huevo  | 10.5 €
+Hamburguesa XXL | Queso Bacon Huevo  | 11.5 €
+TOTAL: 38.0 €
