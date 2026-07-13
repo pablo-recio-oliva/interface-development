@@ -56,4 +56,4 @@ Este proyecto está bajo licencia **MIT**. Consulta el archivo [LICENSE](./LICEN
 
 ---
 
-Desarrollado por **Pablo Recio Oliva** como parte de la formación DAM · [LinkedIn](#) · [Portfolio](#)
+Desarrollado por **Pablo Recio Oliva** como parte de la formación DAM · [LinkedIn](https://www.linkedin.com/in/pablo-recio-oliva/)
